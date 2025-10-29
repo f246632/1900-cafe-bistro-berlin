@@ -1,0 +1,113 @@
+{
+  "categories": [
+    {
+      "name": "Breakfast",
+      "description": "Served daily 9:00 AM - 6:00 PM",
+      "items": [
+        {
+          "name": "Classic Omelette",
+          "description": "Fluffy eggs with crispy bacon, fresh herbs, and seasonal vegetables",
+          "price": "€9.50",
+          "featured": true
+        },
+        {
+          "name": "Porridge Bowl",
+          "description": "Homemade porridge with fresh fruits, nuts, and honey",
+          "price": "€7.50"
+        },
+        {
+          "name": "Pancakes",
+          "description": "Fluffy buttermilk pancakes with maple syrup and butter",
+          "price": "€8.50"
+        },
+        {
+          "name": "Breakfast Platter",
+          "description": "Selection of bread, homemade jams, cheese, cold cuts, and eggs",
+          "price": "€12.00"
+        }
+      ]
+    },
+    {
+      "name": "Lunch Menu",
+      "description": "Traditional European cuisine",
+      "items": [
+        {
+          "name": "Königsberger Meatballs",
+          "description": "Traditional German meatballs in creamy caper sauce",
+          "price": "€11.50"
+        },
+        {
+          "name": "Swabian Ravioli",
+          "description": "Homemade Maultaschen with herbs and butter",
+          "price": "€10.50"
+        },
+        {
+          "name": "Sage Gnocchi",
+          "description": "Handmade gnocchi with sage butter and parmesan",
+          "price": "€9.50"
+        },
+        {
+          "name": "Fresh Salads",
+          "description": "Seasonal salads with house-made dressing",
+          "price": "€8.50",
+          "featured": true
+        }
+      ]
+    },
+    {
+      "name": "Homemade Cakes",
+      "description": "Baked fresh daily",
+      "items": [
+        {
+          "name": "Daily Cake Selection",
+          "description": "Ask for today's homemade cake varieties",
+          "price": "€4.50",
+          "featured": true
+        },
+        {
+          "name": "Seasonal Tarts",
+          "description": "Fruit tarts with fresh seasonal ingredients",
+          "price": "€5.00"
+        }
+      ]
+    },
+    {
+      "name": "Beverages",
+      "description": "Coffee from Berlin's Andraschko roasting house",
+      "items": [
+        {
+          "name": "Espresso / Americano",
+          "description": "Premium Berlin-roasted coffee",
+          "price": "€2.50 / €3.00"
+        },
+        {
+          "name": "Cappuccino / Latte",
+          "description": "With organic milk",
+          "price": "€3.50 / €4.00"
+        },
+        {
+          "name": "Hot Chocolate",
+          "description": "Rich Belgian chocolate",
+          "price": "€4.50",
+          "featured": true
+        },
+        {
+          "name": "Fresh Juices",
+          "description": "Daily selection of fresh pressed juices",
+          "price": "€4.50"
+        },
+        {
+          "name": "Tea Selection",
+          "description": "Wide variety of premium teas",
+          "price": "€3.00"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Cash only - EC and credit cards not accepted",
+    "All prices include tax",
+    "Regional and quality products",
+    "Homemade jams and fresh ingredients daily"
+  ]
+}

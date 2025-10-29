@@ -1,0 +1,28 @@
+{
+  "google_rating": "4.3/5",
+  "total_reviews": "2516",
+  "tripadvisor_rating": "4.0/5",
+  "reviews": [
+    {
+      "author": "Customer Review",
+      "rating": 5,
+      "text": "The best Omlette in town! Super Dressing on the salad. The hostess was welcoming and lovely and the brunch 10/10",
+      "date": "2025",
+      "source": "TripAdvisor"
+    },
+    {
+      "author": "Verified Customer",
+      "rating": 5,
+      "text": "The juices, porridge and hot chocolate were delicious with a varied menu. Great atmosphere near Savignyplatz.",
+      "date": "2025",
+      "source": "Multiple Reviews"
+    },
+    {
+      "author": "Regular Guest",
+      "rating": 4,
+      "text": "Pancakes were very good and the homemade cakes are delicious. Coffee from Berlin's Andraschko roasting house is excellent. A charming spot for breakfast and lunch.",
+      "date": "2024",
+      "source": "Yelp/TripAdvisor"
+    }
+  ]
+}
